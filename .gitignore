@@ -1,0 +1,10 @@
+*.pfx
+*.cer
+*.key
+*.env
+reports/
+logs/
+*.csv
+*.log
+.azure/
+.DS_Store
