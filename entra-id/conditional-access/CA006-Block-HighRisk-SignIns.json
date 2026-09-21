@@ -1,0 +1,32 @@
+{
+  "displayName": "CA006 - Identity Protection - Require MFA on Medium-High Sign-In Risk",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "signInRiskLevels": [
+      "medium",
+      "high"
+    ],
+    "users": {
+      "includeUsers": [
+        "All"
+      ],
+      "excludeGroups": [
+        "REPLACE_WITH_BREAKGLASS_GROUP_ID"
+      ]
+    },
+    "applications": {
+      "includeApplications": [
+        "All"
+      ]
+    },
+    "clientAppTypes": [
+      "all"
+    ]
+  },
+  "grantControls": {
+    "operator": "OR",
+    "builtInControls": [
+      "mfa"
+    ]
+  }
+}

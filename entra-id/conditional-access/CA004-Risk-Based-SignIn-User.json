@@ -1,0 +1,32 @@
+{
+  "displayName": "CA004 - Identity Protection - Require Password Change on High User Risk",
+  "state": "enabledForReportingButNotEnforced",
+  "conditions": {
+    "userRiskLevels": [
+      "high"
+    ],
+    "users": {
+      "includeUsers": [
+        "All"
+      ],
+      "excludeGroups": [
+        "REPLACE_WITH_BREAKGLASS_GROUP_ID"
+      ]
+    },
+    "applications": {
+      "includeApplications": [
+        "All"
+      ]
+    },
+    "clientAppTypes": [
+      "all"
+    ]
+  },
+  "grantControls": {
+    "operator": "AND",
+    "builtInControls": [
+      "mfa",
+      "passwordChange"
+    ]
+  }
+}
